@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Kaiser &amp; Silverion Race - SizedApparel Compatibility</name>
+  <author>Qian</author>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <packageId>qian.kaiser.sizedapparel</packageId>
+  <modVersion>0.3.10</modVersion>
+  <description>A fixed-size SizedApparel adaptation for the female Kaiser (Obsidian Empire) and Silverion (Silver Empire) races.
+
+Breasts are extracted from the original body with nipples baked in, with vagina and anus textures carefully aligned to the original art style. Female only, fixed size, no size scaling and no VLegs. Race-exclusive apparel is not size-adapted.
+
+Requires Obsidian Empire and Sized Apparel for RJW. Silver Empire support is included and loads automatically if that mod is installed. Load after Obsidian Empire, Silver Empire (if used) and SizedApparel. When updating, delete the old mod folder before installing the new version.
+
+为女性凯塞尔（黑铁帝国）与银辉（白银帝国）种族制作的固定尺寸 SizedApparel 适配。胸部提取自原版身体并烘焙乳头，阴道与肛门贴图按原画风对位。仅女性、固定尺寸，不做尺寸缩放与 VLegs，种族专属服装未做尺寸适配。需要黑铁帝国与 Sized Apparel for RJW；白银帝国支持已包含，装有该模组时自动加载。</description>
+  <modDependencies>
+    <li>
+      <packageId>kar.blackironempire.core</packageId>
+      <displayName>Obsidian Empire | Kaiser Race</displayName>
+    </li>
+    <li>
+      <packageId>OTYOTY.SizedApparel</packageId>
+      <displayName>Sized Apparel for RJW (SAR version)</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>kar.blackironempire.core</li>
+    <li>OTYOTY.SizedApparel</li>
+    <li>SizedApparel.Realistic.Body</li>
+    <li>sil.silverempire.dlc</li>
+  </loadAfter>
+</ModMetaData>
